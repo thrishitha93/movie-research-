@@ -1,0 +1,20 @@
+{
+  "name": "movie_rearch_app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple React movie search app using OMDB API.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "echo \"No lint configured\""
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.1.0",
+    "vite": "^5.0.0"
+  }
+}
